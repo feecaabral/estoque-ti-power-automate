@@ -1,0 +1,7 @@
+Codigo,Item,Categoria,MarcaModelo,EstoqueAtual,EstoqueMinimo,Localizacao,Status
+TI001,Notebook,Computador,Dell Latitude,5,2,Armario TI,Ativo
+TI002,Monitor,Monitor,Dell 24 polegadas,8,3,Armario TI,Ativo
+TI003,Mouse,Periferico,Logitech sem fio,20,5,Gaveta TI,Ativo
+TI004,Teclado,Periferico,Dell USB,15,5,Gaveta TI,Ativo
+TI005,Cabo HDMI,Cabo,2 metros,10,4,Caixa cabos,Ativo
+TI006,Headset,Audio,USB,6,2,Armario TI,Ativo
